@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng nhập – LMS</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="login-card">
+      
+      <!-- Logo trường / hệ thống -->
+      <div class="logo">
+        <!-- thay đường dẫn src và alt cho phù hợp -->
+        <img src="../assets/logo/nttulogo.png" alt="Logo Nguyễn Tất Thành" />
+      </div>
+
+      <!-- Form đăng nhập -->
+      <form id="loginForm">
+  <!-- Chọn vai trò -->
+  <div class="form-group">
+    <select id="role" name="role" required>
+      <option value="student" selected>Sinh viên</option>
+      <option value="teacher">Giáo viên</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <input
+      type="text"
+      id="username"
+      name="username"
+      placeholder="Mã số sinh viên / Giáo viên"
+      required
+    />
+  </div>
+  <div class="form-group">
+    <input
+      type="password"
+      id="password"
+      name="password"
+      placeholder="Mật khẩu"
+      required
+    />
+  </div>
+
+  <!-- nút Login -->
+  <button type="submit" class="btn-login">Đăng nhập</button>
+  <!-- nút Register mới -->
+  <a href="register.html" class="btn-login btn-register">Đăng ký</a>
+
+  <div class="extras">
+    <a href="forgot-password.html">Quên mật khẩu?</a>
+  </div>
+</form>
+
+    </div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
